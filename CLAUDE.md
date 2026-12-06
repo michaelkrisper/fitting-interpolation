@@ -15,7 +15,7 @@ pytest                     # test_quadratic.py, test_interpolation.py, < 1 s
 ruff check                 # ruff.toml: E, F, W, I, UP; 120 cols
 ```
 
-CI (`.github/workflows/ci.yml`) runs ruff on 3.14 and pytest on 3.10 to 3.14.
+CI (`.github/workflows/ci.yml`) runs ruff on 3.15 and pytest on 3.10 to 3.15.
 
 ## Architecture
 
